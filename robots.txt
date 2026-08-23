@@ -1,0 +1,10 @@
+# https://pvpmilkshop.github.io/
+
+User-agent: *
+Allow: /
+
+# The farmer portal needs a login. Crawling it wastes budget and would put
+# dead-end pages in search results.
+Disallow: /farmer/
+
+Sitemap: https://pvpmilkshop.github.io/sitemap.xml

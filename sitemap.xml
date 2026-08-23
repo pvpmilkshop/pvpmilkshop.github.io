@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One public page. The site is a single-page app, so the in-page sections
+  (#about, #services, #faq …) are part of this URL rather than separate ones,
+  and the /farmer/* routes are private — see robots.txt.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://pvpmilkshop.github.io/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
