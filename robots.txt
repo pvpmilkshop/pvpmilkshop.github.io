@@ -1,4 +1,4 @@
-# https://pvpmilkshop.github.io/
+# https://pvpmilk.in/
 
 User-agent: *
 Allow: /
@@ -7,4 +7,4 @@ Allow: /
 # dead-end pages in search results.
 Disallow: /farmer/
 
-Sitemap: https://pvpmilkshop.github.io/sitemap.xml
+Sitemap: https://pvpmilk.in/sitemap.xml
